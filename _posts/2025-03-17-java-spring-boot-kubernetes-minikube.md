@@ -48,18 +48,12 @@ $ ./mvnw spring-boot:run
 ```
 >Note: In this case, we are using the Maven wrapper(mvnw) that allows you to run Maven commands without installing Maven locally.
 
-You can then access the API at http://localhost:8080/
-
-<img width="1042" alt="books-api-home-screenshot" src="/assets/img/spring-boot-kubernetes/boot1.png">
-
 #### Option 2:
 You can build a jar file and execute it from the terminal:
 ```
 $ ./mvnw clean package
 $ java -jar target/bookApi-0.0.1-SNAPSHOT.jar
 ```
-
-You can then access the API at http://localhost:8080/
 
 #### Option 3:
 You can open the project in your favorite Java IDE and run it from there.
