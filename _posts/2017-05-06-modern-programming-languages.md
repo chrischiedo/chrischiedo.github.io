@@ -2,7 +2,8 @@
 layout: post
 title: The Rise of Modern Programming Languages
 comments: true
-tags: Rust Golang Scala Swift Kotlin
+tags:
+  - Rust
 excerpt_separator: <!--more-->
 ---
 

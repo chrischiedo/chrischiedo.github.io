@@ -2,7 +2,8 @@
 layout: post
 title: "Book review: Software Engineering at Google"
 comments: true
-tags: [sofware engineering google]
+tags:
+  - performance
 excerpt_separator: <!--more-->
 ---
 

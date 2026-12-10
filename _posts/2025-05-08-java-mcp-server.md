@@ -2,7 +2,8 @@
 layout: post
 title: Building a simple MCP Server in Java
 comments: true
-tags: MCP Java Spring-AI Claude
+tags:
+  - Java
 excerpt_separator: <!--more-->
 ---
 

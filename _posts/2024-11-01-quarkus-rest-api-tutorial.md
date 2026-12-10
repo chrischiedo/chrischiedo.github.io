@@ -1,9 +1,12 @@
 ---
 layout: post
-title: "Get started with Quarkus by building a simple REST API"
-description: "A tutorial to get you up-to speed with Quarkus, a new Java framework"
+title: Get started with Quarkus by building a simple REST API
+description: A tutorial to get you up-to speed with Quarkus, a new Java framework
 comments: true
-tags: Java Quarkus PostgreSQL JDBC Flyway REST
+tags:
+  - Java
+  - Quarkus
+  - GraalVM
 excerpt_separator: <!--more-->
 ---
 

@@ -2,7 +2,8 @@
 layout: post
 title: How to deploy a Spring Boot application on a local Kubernetes cluster with minikube
 comments: true
-tags: Java Spring Boot Kubernetes minikube
+tags:
+  - Java
 excerpt_separator: <!--more-->
 ---
 

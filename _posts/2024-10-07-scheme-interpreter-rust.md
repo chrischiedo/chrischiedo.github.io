@@ -1,9 +1,10 @@
 ---
 layout: post
-title: "Building a minimal Scheme Interpreter in Rust"
-description: "A tutorial on to write a minimal Lisp-like interpreter in Rust"
+title: Building a minimal Scheme Interpreter in Rust
+description: A tutorial on to write a minimal Lisp-like interpreter in Rust
 comments: true
-tags: Rust Scheme Lisp Funtional programming S-expressions
+tags:
+  - Rust
 excerpt_separator: <!--more-->
 ---
 
