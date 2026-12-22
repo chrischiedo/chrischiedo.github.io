@@ -22,7 +22,7 @@ Apart from putting into practice the knowledge gained over the last several mont
 - I am interested in researching more about property-based graph databases, particularly the application of [Linear Algebra](https://en.wikipedia.org/wiki/Linear_algebra) techniques in the analysis of graph algorithms (see [GraphBLAS](https://graphblas.org/) and [adjacency matrices](https://en.wikipedia.org/wiki/Adjacency_matrix)).
 - I wanted a database project (Rust-based, of course) that I could keep hacking on as I deepen my understanding of graph databases.
 
-If the project ever finds a greater appeal beyond my initial goals, that will be a side effect (not an intended aim).
+If the project ever finds a greater appeal beyond my initial goals, that will be a side effect (not an intended aim). I should also mention that this project was greatly inspired by [FalkorDB](https://github.com/FalkorDB/FalkorDB).
 
 > **Full disclosure**: I used Claude heavily, both as a thought/research partner and for code generation (especially for tests and docs). It would have taken me much much longer to work on such a project without the help of AI. As for any shortcomings, perhaps poor design/architectural decisions, those are squarely on me, not the AI.
 
@@ -50,7 +50,7 @@ Install the [Neo4j Bolt driver](https://neo4j.com/docs/api/python-driver/current
 pip install neo4j
 ```
 
-Then the code (note: this is same [example](https://neo4j.com/docs/api/python-driver/current/#quick-example) from the Python driver's docs):
+Then the code (note: this is the same [example](https://neo4j.com/docs/api/python-driver/current/#quick-example) from the Python driver's docs):
 
 ```python
 from neo4j import GraphDatabase, RoutingControl
