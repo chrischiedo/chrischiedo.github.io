@@ -12,8 +12,8 @@ Here is a list of some of my favourite technical and non-technical books:
 
 ### Technical books
 
-- Code Complete by Steve McConnell
 - Software Engineering at Google by Titus Winters, et al.
+- Code Complete by Steve McConnell
 - Algorithms by Robert Sedgewick & Kevin Wayne
 - The Algorithm Design Manual by Steven Skiena
 - Data Structures and Algorithms in Python by Michael Goodrich, et al.
@@ -23,32 +23,27 @@ Here is a list of some of my favourite technical and non-technical books:
 - Computer Architecture by John Hennessy & David Patterson
 - Operating Systems: Three Easy Pieces by Remzi Arpaci-Dusseau
 - Crafting Interpreters by Robert Nystrom
+- CPython Internals by Anthony Shaw
 - Writing a C Compiler by Nora Sandler
 - Programming Language Pragmatics by Michael Scott
 - Modern Compiler Implementation by Andrew Appel
 - Engineering A Compiler by Keith Cooper & Linda Torczon
 - Types and Programming Languages by Benjamin Pierce
 - Real World OCaml by Yaron Minsky, et al.
-- CPython Internals by Anthony Shaw
 - The C Programming Language by Brian Kernighan & Dennis Ritchie
 - A Tour of C++ by Bjarne Stroustrup
 - Professional C++ by Marc Gregoire
 - The Linux Programming Interface by Michael Kerrisk
 - The Linux Command Line by William Shotts
 - The Rust Programming Language by Steve Klabnik & Carol Nichols
-- Rust for Rustaceans by Jon Gjengset
-- Zero to Production in Rust by Luca Palmieri
 - Programming Rust by Jim Blandy, et al.
+- Rust for Rustaceans by Jon Gjengset
 - Rust Atomics and Locks by Mara Bos
+- Zero to Production in Rust by Luca Palmieri
 - Python Cookbook by David Beazley & Brian Jones
-- Java Programming: 24-Hour Trainer by Yakov Fain
 - Java in a Nutshell by Ben Evans, et al.
 - Effective Java by Joshua Bloch
-- The Well-Grounded Java Developer by Ben Evans, et al.
-- Java Concurrency in Practice by Brian Goetz, et al.
-- Java: The Complete Reference by Herbert Schildt
 - Designing Data-Intensive Applications by Martin Kleppmann
-- Understanding Distributed Systems by Roberto Vitillo
 - Database Internals by Alex Petrov
 - Building Microservices by Sam Newman
 - Head First Design Patterns by Eric Freeman & Elisabeth Robson
